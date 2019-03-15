@@ -12,3 +12,6 @@
 * Simple bm.wikipedia.org dump: `mwoffliner --mwUrl=https://bm.wikipedia.org/ --adminEmail="kelson@kiwix.org" --verbose`
 * Last `mwoffliner` execution was OK `echo $?` (`0` should be printed)
 * ZIM file has been created properly: `zimdump -C out/wikipedia_bm_all_2019-03.zim` and `zimcheck out/wikipedia_bm_all_2019-03.zim`
+
+## Complexer Wikipedia case
+* Based on custom article & favicon: `mwoffliner --verbose --mwUrl="https://en.wikipedia.org/" --adminEmail=kelson@kiwix.org --customZimFavicon="https://upload.wikimedia.org/wikipedia/en/thumb/e/ec/Soccer_ball.svg/900px-Soccer_ball.svg.png" --customZimTitle="Football by Wikipedia" --customZimDescription="Wikipedia articles dedicated to Football" --articleList=https://download.kiwix.org/wp1/enwiki/projects/Football`
