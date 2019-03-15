@@ -1,3 +1,8 @@
+## Source code
+* `Changelog` has been updated
+* `README` is still up2date
+* Docker image build (change repo for testing): `docker build docker`
+
 ## Installation
 * Global installation works on Linux with nodejs 10: `sudo install -g openzim/mwoffliner`
 * Version is printed properly: `mwoffliner --version` and `mwoffliner -v`
