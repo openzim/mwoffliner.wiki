@@ -15,3 +15,9 @@
 
 ## Complexer Wikipedia case
 * Based on custom article & favicon: `mwoffliner --verbose --mwUrl="https://en.wikipedia.org/" --adminEmail=kelson@kiwix.org --customZimFavicon="https://upload.wikimedia.org/wikipedia/en/thumb/e/ec/Soccer_ball.svg/900px-Soccer_ball.svg.png" --customZimTitle="Football by Wikipedia" --customZimDescription="Wikipedia articles dedicated to Football" --articleList=https://download.kiwix.org/wp1/enwiki/projects/Football`
+
+## Home page
+* Only articles in `--articleList` are mirrored (not the default home page)
+* Using `--articleList` implies using the default thumbnailed welcome page
+* Wiki home page properly retrieved if no `--articleList` or `--customMainPage`
+* `--customMainPage` works properly even if article is not in the list of `--articleList`
