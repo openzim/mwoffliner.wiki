@@ -4,7 +4,7 @@
 * Docker image build (change repo for testing): `docker build docker`
 
 ## Installation
-* Global installation works on Linux with nodejs 10: `sudo install -g openzim/mwoffliner`
+* Global installation works on Linux with nodejs 10: `sudo npm install -g openzim/mwoffliner`
 * Version is printed properly: `mwoffliner --version` and `mwoffliner -v`
 * Help is printed properly: `mwoffliner --help` and `mwoffliner -h` and `mwoffliner`
 
