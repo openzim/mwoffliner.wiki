@@ -1,6 +1,7 @@
 ## Source code
 * [ ] `Changelog` has been updated
 * [ ] `README` is still up2date
+* [ ] git tag set properly
 * [ ] Docker image build (change repo for testing): `docker build docker`
 
 ## Installation
