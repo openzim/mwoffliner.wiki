@@ -26,6 +26,3 @@ Also do same as above with en top 100:
 * [ ] Using `--articleList` implies using the default thumbnailed welcome page
 * [ ] Wiki home page properly retrieved if no `--articleList` or `--customMainPage`
 * [ ] `--customMainPage` works properly even if article is not in the list of `--articleList`
-
-## Integrity
-* [ ] `zimcheck` of bm.wikipedia.org ZIM file should not report any "not normal" problem
