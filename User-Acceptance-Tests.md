@@ -28,4 +28,4 @@ Also do same as above with en top 100:
 * [ ] `--customMainPage` works properly even if article is not in the list of `--articleList`
 
 ## Integrity
-* [] `zimcheck` of bm.wikipedia.org ZIM file should not report any "not normal" problem
+* [ ] `zimcheck` of bm.wikipedia.org ZIM file should not report any "not normal" problem
