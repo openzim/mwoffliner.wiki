@@ -7,7 +7,7 @@ Common case: WPEN
 
 Example URLs:
 
-Remote: `https://en.wikipedia.org/w/rest.php/v1/page/Main_Page/`
+Remote: `https://en.wikipedia.org/api/rest_v1/page/mobile-sections/Main_Page`
 
 Local: `http://localhost:6927/edutechwiki.unige.ch/v1/page/mobile-sections/Zim`
 
