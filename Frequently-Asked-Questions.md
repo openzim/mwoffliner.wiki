@@ -1,0 +1,3 @@
+### Which value for `--mwUrl`?
+
+`--mwUrl` value is the MediaWiki base URL. It should be considered like an URL prefix on which the [URL paths](https://en.wikipedia.org/wiki/URL#Syntax) (for example `--mwWikiPath` value) will be appended. Usually the `--mwUrl` URL is only composed from the protocol scheme and the domain name (for example `https://en.wikipedia.org`), but if the whole MediaWiki is not available at the root of the host, then you might have to add a path.
