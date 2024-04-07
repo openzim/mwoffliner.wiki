@@ -19,4 +19,6 @@
 ## Which value for `--mwRestApiPath`?
 `--mwRestApiPath` value is the [MediaWiki REST API](https://www.mediawiki.org/wiki/API:REST_API) [URL path](https://en.wikipedia.org/wiki/URL#Syntax) for `RestApi` (desktop) HTML renderer. You can find it by loading the `Special:Version` page to get the `rest.php`. For example for [Wikipedia in English](https://en.wikipedia.org/), this is `/w/rest.php` and you can see it [here](https://en.wikipedia.org/wiki/Special:Version#mw-version-entrypoints).
 
+## What is the option `--forceRender`?
 
+To retrieve HTML pages from a remote MediaWiki instance, MWoffliner deals with Mediawiki APIs. MediaWiki provides multiples ways to retrieve HTML pages, but depending of the version of MediaWiki and the way it is setup, many of them might be unavailable. Per default, MWoffliner will do it's best to pick the right API: priority given on modern & mobile friendly API end-points (see https://github.com/openzim/mwoffliner/wiki/API-end%E2%80%90points). If you want to force the usage of a specific one, then use the option `--forceRender`. 
