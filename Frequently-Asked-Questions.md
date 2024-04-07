@@ -17,7 +17,6 @@
 `--mwModulePath` value is the [MediaWiki module load](https://www.mediawiki.org/wiki/Manual:Load.php) [path](https://en.wikipedia.org/wiki/URL#Syntax). Usually the path value here is very similar to the one of `--mwActionApiPath` as `load.php` is positioned just beside `api.php`. You can find it by loading the `Special:Version` page. For example for [Wikipedia in English](https://en.wikipedia.org/), this is `/w/load.php` and you can see it [here](https://en.wikipedia.org/wiki/Special:Version#mw-version-entrypoints).
 
 ## Which value for `--mwRestApiPath`?
-`--mwRestApiPath` value is the [MediaWiki REST API](https://www.mediawiki.org/wiki/API:REST_API) [URL path](https://en.wikipedia.org/wiki/URL#Syntax). Usually the path value here is very similar to the one of `--mwActionApiPath` as `rest.php` is positioned just beside `api.php`.
-You can find it by loading the `Special:Version` page. For example for [Wikipedia in English](https://en.wikipedia.org/), this is `/w/load.php` and you can see it [here](https://en.wikipedia.org/wiki/Special:Version#mw-version-entrypoints).
+`--mwRestApiPath` value is the [MediaWiki REST API](https://www.mediawiki.org/wiki/API:REST_API) [URL path](https://en.wikipedia.org/wiki/URL#Syntax) for (desktop) HTML rendering. You can find it by loading the `Special:Version` page to get the `rest.php` path and then append `/v1/page/`.
 
 
