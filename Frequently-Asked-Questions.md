@@ -1,5 +1,12 @@
 ## Command line options
 
+### Can all MediaWiki instances be scraped?
+
+MWoffliner can not scrape any online MediaWiki instance. Here are the prerequisites:
+* MediaWiki version should be `1.17` or higher
+* MediaWiki API activated an have one of [following end-points](https://github.com/openzim/mwoffliner/wiki/API-end%E2%80%90points) activated
+* Remote instance should be stable an able to provide proper response for all articles requested.
+
 ### Which value for `--mwUrl`?
 
 `--mwUrl` value is the MediaWiki base URL. It should be considered like an URL prefix on which the [URL paths](https://en.wikipedia.org/wiki/URL#Syntax) (for example `--mwWikiPath` value) will be appended. Usually the `--mwUrl` URL is only composed from the protocol scheme and the domain name (for example `https://en.wikipedia.org`), but if the whole MediaWiki is not available at the root of the host, then you might have to add a path. You can observe the Mediawiki base URL just by loading the main page of the remote MediaWiki instance, but it's also given on the `Special:Version` page, here for example on [Wikipedia in English](https://en.wikipedia.org/wiki/Special:Version#mw-version-entrypoints).
