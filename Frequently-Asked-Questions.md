@@ -2,10 +2,12 @@
 
 ### Can all MediaWiki instances be scraped?
 
-MWoffliner can not scrape any online MediaWiki instance. Here are the prerequisites:
-* MediaWiki version should be `1.17` or higher
-* MediaWiki API activated an have one of [following end-points](https://github.com/openzim/mwoffliner/wiki/API-end%E2%80%90points) activated
-* Remote instance should be stable an able to provide proper response for all articles requested.
+MWoffliner can not scrape any online MediaWiki instance. 
+
+Here are the prerequisites:
+* MediaWiki version must be `1.17` or higher
+* MediaWiki API must be activated and one of [following end-points](https://github.com/openzim/mwoffliner/wiki/API-end%E2%80%90points) must be activated
+* Mediawiki instance must be stable and able to provide proper responses for **all** articles requested
 
 ### Which value for `--mwUrl`?
 
