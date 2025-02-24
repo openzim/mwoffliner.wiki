@@ -5,7 +5,7 @@
 MWoffliner can not scrape any online MediaWiki instance. 
 
 Here are the prerequisites:
-* MediaWiki version must be `1.17` or higher
+* MediaWiki version must be `1.27` or higher
 * MediaWiki API must be activated and one of [following end-points](https://github.com/openzim/mwoffliner/wiki/API-end%E2%80%90points) must be activated
 * Mediawiki instance must be stable and able to provide proper responses for **all** articles requested
 
