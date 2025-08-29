@@ -31,3 +31,11 @@ Here are the prerequisites:
 ### What is the option `--forceRender`?
 
 To retrieve HTML pages from a remote MediaWiki instance, MWoffliner deals with Mediawiki APIs. MediaWiki provides multiples ways to retrieve HTML pages, but depending of the version of MediaWiki and the way it is setup, many of them might be unavailable. Per default, MWoffliner will do it's best to pick the right API: priority given on modern & mobile friendly API end-points (see https://github.com/openzim/mwoffliner/wiki/API-end%E2%80%90points). If you want to force the usage of a specific one, then use the option `--forceRender`.
+
+### How can I know if a given website is a Mediawiki?
+
+There is no fool-proof solution to that, but a quite reliable one seems to be:
+- open any article on the website (like not the home page, but a children page) on Firefox, Chrome, Edge browsers on your desktop
+- open the DevTools (command vary) and go to the "Console"
+- type `mw.config.get('skin')` in the Console prompt and press Enter
+- if you get a value, then this is a Mediawiki for sure ; if you get an error, then this is a high probability this is not a Mediawiki 
