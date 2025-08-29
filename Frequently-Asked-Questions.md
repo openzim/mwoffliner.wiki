@@ -36,6 +36,6 @@ To retrieve HTML pages from a remote MediaWiki instance, MWoffliner deals with M
 
 There is no fool-proof solution to that, but a quite reliable one seems to be:
 - open any article on the website (like not the home page, but a children page) on Firefox, Chrome, Edge browsers on your desktop
-- open the DevTools (command vary) and go to the "Console"
+- open the DevTools (shortcut vary, search on the Internet for an HowTo) and go to the "Console"
 - type `mw.config.get('skin')` in the Console prompt and press Enter
 - if you get a value, then this is a Mediawiki for sure ; if you get an error, then this is a high probability this is not a Mediawiki 
