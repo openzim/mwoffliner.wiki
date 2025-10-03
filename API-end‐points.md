@@ -1,6 +1,6 @@
 MWOffliner needs to have access to the module API (`/w/load.php` by default, controlled with `--mwModulePath`) and action API (`/w/api.php` by default, controlled with `--mwActionApiPath`).
 
-In addition to that, MWOffliner requires one additional API for some renderers.
+Since 1.16, ActionParse is the default renderer and it uses only these two APIs. Other renderers one additional API.
 
 MWoffliner supports the following renderers to retrieve HTML:
 
