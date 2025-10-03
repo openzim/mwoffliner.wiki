@@ -15,6 +15,9 @@ Here are the prerequisites:
 
 ### Which value for `--mwWikiPath`?
 
+> [!WARNING] 
+> `--mwWikiPath` has been deprecrated in 1.17, you should not use it anymore. It will me removed in next major
+
 `--mwWikiPath` value is the MediaWiki wiki base [URL path](https://en.wikipedia.org/wiki/URL#Syntax). This is the Web browser visible path configured to access any article; the article ID being appended directly after. Usually this is just `/wiki/`. You can also put there the [index.php end-point path](https://www.mediawiki.org/wiki/Manual:Index.php). For example, for [Wikipedia in English](https://en.wikipedia.org/), you can indifferently configure `/wiki/` or `/w/index.php`. You can observe the Mediawiki base URL just by loading the main page of the remote MediaWiki instance, but it's also given on the `Special:Version` page, here for example on [Wikipedia in English](https://en.wikipedia.org/wiki/Special:Version#mw-version-entrypoints).
 
 ### Which value for `--mwActionApiPath`?
